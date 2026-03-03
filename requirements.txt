@@ -1,0 +1,6 @@
+anthropic
+pywin32
+psutil
+aiosqlite
+pyyaml
+python-dotenv
